@@ -2,5 +2,7 @@
 build/
 main
 *.exe
+*.pdf
+*.zip
 .DS_Store
 .vscode/

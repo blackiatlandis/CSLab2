@@ -5,6 +5,6 @@ project(ISP_Lab2 VERSION 1.0)
 set(CMAKE_C_STANDARD 11)
 add_compile_options(-Wall -Wextra -g)
 
-add_executable(mathProgram main.c math_utils.c)
+add_executable(mathProgram ./src/main.c ./src/math_utils.c)
 
 target_include_directories(mathProgram PUBLIC include)
